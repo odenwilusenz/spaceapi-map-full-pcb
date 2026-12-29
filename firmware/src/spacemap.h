@@ -1,0 +1,101 @@
+
+/*
+ * CC0: This work (spacemap.h) has been marked as dedicated to the public domain.
+ * https://creativecommons.org/public-domain/cc0/
+ */
+
+
+const char* spaces[] = {
+  // 0
+  "https://www.posttenebraslab.ch/status/status.json",
+  "https://spaceapi.kabelsalat.ch/",
+  "http://cccfr.de/status/spaceapi.py",
+  "https://vspace.one/spaceapi.json",
+  "https://spaceapi.odenwilusenz.ch/api.json",
+  "https://spacestatus.toolbox-bodensee.de",
+  "https://status.crdmp.ch/",
+  "https://club.entropia.de/spaceapi",
+  "https://api.section77.de/",
+  "https://fixme.ch/cgi-bin/spaceapi.py",
+  // 1
+  "https://maschinenstate.42dots.de",
+  "https://api.haxko.space/",
+  "https://api.westwoodlabs.de/spaceapi",
+  "https://api.chaos-darmstadt.de/",
+  "https://status.ccc-ffm.de/spaceapi.json",
+  "https://status.schaffenburg.org/spaceapi.php",
+  "https://status.aachen.ccc.de/spaceapi",
+  "https://api.koeln.ccc.de",
+  "http://spaceapi.hacksaar.de/status.json",
+  "https://spaceapi.c3l.lu/status.json",
+  // 2
+  "https://spaceapi.sfz-aalen.space/api/spaceapi.json",
+  "https://status.nerdberg.de/api/space",
+  "https://spaceapi.ctbk.de",
+  "https://complb.de/spaceapi.json",
+  "https://api.shackspace.de/v1/spaceapi",
+  "https://spaceapi.temporaerhaus.de/spaceapi.json",
+  "https://api.openlab-augsburg.de/data.json",
+  "https://api.muc.ccc.de/spaceapi.json",
+  "http://stats.bytewerk.org/status.json",
+  "https://www.ccc-mannheim.de/spaceapi/spaceapi.json",
+  // 3
+  "https://api.z-labor.space/spaceapi.json",
+  "https://chaoschemnitz.de/chch.json",
+  "https://www.binary-kitchen.de/spaceapi.php",
+  "https://spaceapi.it-syndikat.org/api/status.php",
+  "https://status.realraum.at/spaceapi.json",
+  "https://segvault.space/internal/spacecore/opendata/spaceapi",
+  "https://devlol.org/status/hackerspaceapi/",
+  "https://c3d2.de/spaceapi.json",
+  "https://brmlab.cz/spaceapi/brmstatus.json",
+  "https://www.werkraum.space/spaceapi/current/",
+  // 4
+  "https://api.nerd2nerd.org/status.json",
+  "https://hsmr.cc/spaceapi.json",
+  "https://state.maglab.space/spaceapi.json",
+  "https://api.flipdot.org/",
+  "https://c3pb.de/uptime.json",
+  "https://status.space.bi/status.json",
+  "https://status.makerspace-erfurt.de/status.json",
+  "https://status.kraut.space/api",
+  "https://spaceapi.hackzogtum-coburg.de",
+  "https://status.bckspc.de/spacestatus.php",
+  // 5
+  "https://freieslabor.org/api/info",
+  "https://status.stratum0.org/status.json",
+  "https://spaceapi.ccc-p.org/",
+  "https://status.metameute.de/status/spaceapi.json",
+  "https://spaceapi.hamburg.ccc.de/",
+  "https://port39.de/spaceapi.json",
+  "https://hacklabor.de/api/space/v1/",
+  "https://status.mainframe.io/api/spaceInfo",
+  "https://spaceapi.eigenbaukombinat.de/status_ebk.json",
+  "https://spaceapi.afra-berlin.eu/",
+  // 6
+  "https://keinanschluss.un-hack-bar.de/spaceapi.json",
+  "http://status.ctdo.de/api/spaceapi/v13",
+  "https://spaceapi.c3re.de/",
+  "https://status.chaospott.de/status.json",
+  "https://api.devtal.de/",
+  "https://chaosdorf.de/space_api.json",
+  "https://spaceapi.tdvenlo.nl/spaceapi.json",
+  "https://hack42.nl/spacestate/json.php",
+  "https://spaceapi.tkkrlab.nl/",
+  "https://api.warpzone.ms/spaceapi",
+  // 7
+  "http://techinc.nl/space/spacestate.json",
+  "https://spaceapi.pixelbar.nl/",
+  "https://space.nurdspace.nl/spaceapi/status.json",
+  "https://hackalot.nl/statejson",
+  "https://status.brixel.space/api/status",
+  "https://api.hsbxl.be/index.php/0.1/spaceapi/",
+  "https://spaceapi.voidwarranties.be",
+  "https://state.hackerspacenijmegen.nl/state.json",
+  "https://state.awesomespace.nl",
+  "https://bitlair.nl/spaceapi.json",
+  // 8
+  "https://mqtt.hackerspace-drenthe.nl/spaceapi",
+  "https://maakplek.nl/api/",
+  "http://frack.nl/spacestate/?api"
+};
